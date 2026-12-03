@@ -30,3 +30,34 @@ bg-[#dafb2b]
 
 
 https://typeshyt-cqhg.vercel.app/
+
+
+
+//updated the ui and made correct rendering of home page list
+
+
+
+
+      <CodeEditor language="c">
+        {`#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    int a, b, sum;
+
+    printf("Enter first number: ");
+    scanf("%d", &a);
+
+    printf("Enter second number: ");
+    scanf("%d", &b);
+
+    sum = a + b;
+
+    printf("\\n----- RESULT -----\\n");
+    printf("First Number  : %d\\n", a);
+    printf("Second Number : %d\\n", b);
+    printf("Sum           : %d\\n", sum);
+
+    return 0;
+}`}
+      </CodeEditor>

@@ -47,7 +47,7 @@ I'll be using my main account as the contributor and borrowing my friend's accou
         <p>Step 1: Create a Repository</p>
 First, log in to your friend's GitHub account and create a new repository.
 
-Let's call it git-contribution-demo.
+Let's call it test1.
 
 Inside that repository, create a file named main.c and add some basic C code:
 Commit the file.

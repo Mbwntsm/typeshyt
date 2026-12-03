@@ -6,6 +6,62 @@ type Blogs = {
 };
 
 export const blogs: Blogs[] = [
+  
+
+  {
+  title: "~ hmmmm electronics hmmmm ~",
+    date: "November 25, 2026",
+    path: "git_pr",
+    Author: "scat",
+  },
+  {
+  title: "data analysis ",
+    date: "November 25, 2026",
+    path: "git_pr",
+    Author: "scat",
+  },
+  {
+  title: "how to actually solves math and physics questions in python  ",
+    date: "November 25, 2026",
+    path: "astro",
+    Author: "scat",
+  },
+  {
+  title: "python build system and oops concept ",
+    date: "November 25, 2026",
+    path: "git_pr",
+    Author: "scat",
+  },
+  {
+  title: "state diagrams just to understand projects better with mermaid",
+    date: "November 25, 2026",
+    path: "git_pr",
+    Author: "scat",
+  },
+  {  
+    title: "High time to learn python framework (hosting redact model with FASTapi end point)",
+    date: "November 25, 2026",
+    path: "git_pr",
+    Author: "scat",
+  },
+  {
+  title: "Machine learning and deep learning with  python toolkit ",
+    date: "November 25, 2026",
+    path: "machinelearning",
+    Author: "scat",
+  },
+  {
+  title: "OCR + OpenCV + [Tesseract, PaddleOCR, EasyOCR] + [Regex , NER] + FastAPI",
+    date: "November 25, 2026",
+    path: "text_editor",
+    Author: "scat",
+  },
+  {
+    title: "python virtual environment venv",
+    date: "November 29, 2026",
+    path: "venv",
+    Author: "scat",
+  },
  {
   title: "Welcome to the world of Open source, git fork and pull requests!",
     date: "November 25, 2026",
