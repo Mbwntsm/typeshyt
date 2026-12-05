@@ -30,6 +30,10 @@ export const Friends: Listz[] = [
     path:"aniket"
    },
    {
+    title:"Metro",
+    path:"metro"
+   },
+   {
     title:"Amaan",
     path:"amaan",
    }

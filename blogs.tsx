@@ -21,25 +21,19 @@ export const blogs: Blogs[] = [
     Author: "scat",
   },
   {
-  title: "how to actually solves math and physics questions in python  ",
+  title: "First time solving some math and physics questions in python using SciPy library",
     date: "November 25, 2026",
     path: "astro",
     Author: "scat",
   },
-  {
-  title: "python build system and oops concept ",
-    date: "November 25, 2026",
-    path: "git_pr",
-    Author: "scat",
-  },
-  {
-  title: "state diagrams just to understand projects better with mermaid",
+  {  
+    title: "High time to learn python framework (hosting redact model with FASTapi end point)",
     date: "November 25, 2026",
     path: "git_pr",
     Author: "scat",
   },
   {  
-    title: "High time to learn python framework (hosting redact model with FASTapi end point)",
+    title: "Transformers and NLP",
     date: "November 25, 2026",
     path: "git_pr",
     Author: "scat",
@@ -54,6 +48,18 @@ export const blogs: Blogs[] = [
   title: "OCR + OpenCV + [Tesseract, PaddleOCR, EasyOCR] + [Regex , NER] + FastAPI",
     date: "November 25, 2026",
     path: "text_editor",
+    Author: "scat",
+  },
+  {
+  title: "Markdown and Mermaid in React",
+    date: "November 25, 2026",
+    path: "mermaidandmarkdown",
+    Author: "scat",
+  },
+  {
+  title: "Obejct oriented programming and python build system",
+    date: "November 25, 2026",
+    path: "oops",
     Author: "scat",
   },
   {

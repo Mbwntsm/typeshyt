@@ -27,16 +27,35 @@ export default function Yeat() {
       linklink: "https://youtube.com/playlist?list=PLmxndgxyabSoy7Rrz8osrT02DYPyXBkUw&si=5ozLx_q4o_Ia8TIG"
     },
     {
-      title: "MAMAFICATION",
-      linklink: "https://youtube.com/playlist?list=OLAK5uy_kEoGZToxbNHRQiCSOaVFQvJyF7lRTIfhQ&si=hhKkees97O2vMMBb"
+      title: "Lyfe",
+      linklink: "https://youtube.com/playlist?list=OLAK5uy_mPs3jP3I1atAU5YItajPXagz0iqJQMQvA&si=-M2YmsVM1Pi7otl5"
     },
     {
-      title: "RUAB",
-      linklink: "https://youtube.com/playlist?list=OLAK5uy_ktsWzdoQxAWCdBIbp1EcGxYujIbH85rxI&si=8cw5x-P_ycEPPico"
+      title: "Afterlyfe",
+      linklink: "https://youtube.com/playlist?list=OLAK5uy_lDBYrXNi2Kg6pK_4vYv-M_XUeuPYn97Ug&si=0sJw9CDe_zG8VRZ0"
     },
     {
-      title: "Aja",
-      linklink: "https://youtube.com/playlist?list=OLAK5uy_nNSt2pxzqur9OlUok2h9mJDnHQ1YqFA-8&si=akIbsID1c0sr2eba"
+      title: "Luh Leaky Vol. 1",
+      linklink:" https://youtube.com/playlist?list=OLAK5uy_l4mYdJv2trKd-OIwHJyyeWz_lhbyMfejM&si=HxosHJaEESueIzU0"
+    },
+    {
+      title: "Different Creature",
+      linklink: "https://youtube.com/playlist?list=OLAK5uy_lHJMFXbKXJPE8SEcbNqtjIYi_B77LzsgI&si=rvJRhHaL6xnocyJZ"
+    },{
+      title: "LYFESTYLE",
+      linklink:"https://youtube.com/playlist?list=OLAK5uy_nhCMRPu-6baXEHr20YmwjGBeqMLC7Hrn4&si=PO-oMlHD72rVzwNz"
+    },
+    {
+      title:"DANGEROUS SUMMER",
+      linklink:"https://youtube.com/playlist?list=OLAK5uy_ngJEN77sgYZkaTTP0zV28PjlY47fMOb4I&si=q2XhQfbOwDx0qoYh"
+    },
+    {
+      title:"ADL",
+      linklink:"https://youtube.com/playlist?list=OLAK5uy_nPb6ASPg2IV4ZGMx1GFKvvP4xC0QbfCeo&si=uhX1kkW6lLOyuPDN"
+    },
+    {
+      title:"COCOON",
+      linklink:"https://youtube.com/playlist?list=OLAK5uy_n5OxOyK5Dp02nXQdAp0OfMzvOQPKCYyH8&si=_m66T_6KQpdjodiC"
     }
 
   ];
