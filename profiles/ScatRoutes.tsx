@@ -19,7 +19,7 @@ function ScatRoutes() {
       <Route path="/scat/machinelearning" element={<Machinelearning/>}/>
       <Route path="/scat/Oops" element={< Oops/>}/>
       <Route path ="/scat/mermaidandmarkdown" element={<Mermaidmarkdown/>}/>
-      
+     
     </Routes>
   );
 }

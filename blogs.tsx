@@ -51,15 +51,15 @@ export const blogs: Blogs[] = [
     Author: "scat",
   },
   {
-  title: "Markdown and Mermaid in React",
+   title: "Object oriented programming and python build system",
     date: "November 25, 2026",
-    path: "mermaidandmarkdown",
+    path: "oops",
     Author: "scat",
   },
   {
-  title: "Obejct oriented programming and python build system",
+  title: "Markdown and Mermaid",
     date: "November 25, 2026",
-    path: "oops",
+    path: "mermaidandmarkdown",
     Author: "scat",
   },
   {

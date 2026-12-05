@@ -1,6 +1,6 @@
 
 import { Link, Outlet, useLocation } from "react-router-dom";
-
+import ScrollToTop from "../src/scrolltop/ScrollToTop";
 function BlogLayout() {
   const location = useLocation();
 
@@ -24,6 +24,7 @@ function BlogLayout() {
       <div
         className={`mx-auto w-full max-w-6xl h-full overflow-hidden px-5 sm:px-8 flex flex-col ${getProfileColor()}`}
       >
+          <ScrollToTop />
 
         {/* Header */}
         <header className="w-full px-4 sm:px-6 py-5 shrink-0">

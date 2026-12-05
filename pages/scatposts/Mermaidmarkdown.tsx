@@ -1,9 +1,12 @@
 import Paragraph from '../../src/components/Paragarph';
 import Title from '../../src/components/Title';
 import { ImagieBanner } from '../../src/components/Imagie';
-
 import Hank from '../zimages/gifs/shocked-breaking-bad.gif';
 
+import myfirst from '../markdowns/myfirst.md?raw'
+import MarkdownRenderer from '../../src/components/MarkdownRendere';
+
+import { Link } from 'react-router-dom';
 
 function Mermaidmarkdown() {
 
@@ -48,7 +51,21 @@ Just write some code, and boom! You've got a diagram.
 
 Pretty cool, right?
 
-So, in this post, let's take a closer look at these two discoveries: Markdown and Mermaid.js, and see how they can make our lives as developers a whole lot easier.</Paragraph>
+So, in this post, let's take a closer look at these two discoveries: Markdown and Mermaid.js, and see how they can make our lives as developers a whole lot easier.
+
+</Paragraph>
+
+
+      
+  <MarkdownRenderer content={myfirst} />
+  <Paragraph> 
+    <Link
+              to="/scat/mermaidandmarkdown/md_raw_text_file"
+              className="text-xl sm:text-1xl font-bold tracking-tight text-blue-500 whitespace-nowrap"
+            >
+             Raw_.md_file_of_this_post
+            </Link></Paragraph>
+  
     </>
   )
 }
