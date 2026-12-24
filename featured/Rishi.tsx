@@ -28,7 +28,7 @@ function Rishi() {
     },
     {
       title: "Astroworld",
-      artist: "Kanye",
+      artist: "Kanye West",
       linklink: "https://youtube.com/playlist?list=OLAK5uy_m6xt1ZipEd_hALlmTOFY6S9OORu5LqPqc&si=2sQvoYO9o6oBbTgh"
     }
   ];
@@ -37,10 +37,9 @@ function Rishi() {
     <div className="min-h-screen  text-white px-6 py-16">
       <div className="max-w-2xl mx-auto">
         <h1 className="text-3xl font-bold tracking-tight mb-2">
-          Recently
+          You have no idea how chill my reyna main is
         </h1>
         <p className="text-sm text-gray-500 mb-10">
-         add something about your albums
         </p>
 
         <div className="flex flex-col gap-3">

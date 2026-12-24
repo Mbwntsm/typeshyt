@@ -6,7 +6,7 @@ type ParagraphProps = {
 
 function Paragraph({ children }: ParagraphProps) {
   return (
-    <div className="text-gray-700 text-white/50 mb-10">
+    <div className="text-gray-700 text-white/60 mb-10">
       {children}
     </div>
   );

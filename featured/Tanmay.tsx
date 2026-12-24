@@ -67,7 +67,7 @@ function Tanmay() {
           Whole lotta red
         </h1>
         <p className="text-sm text-gray-500 mb-10">
-          whole lotta red
+          whole lotta red fr fr!
         </p>
 
         <div className="flex flex-col gap-3 ">

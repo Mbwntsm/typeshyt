@@ -1,5 +1,6 @@
 import ReactMarkdown from "react-markdown";
-
+import remarkMath from  "remark-math";
+import rehypeKatex from "rehype-katex";
 
 
 export default function MarkdownRenderer({ content }) {
@@ -7,7 +8,8 @@ export default function MarkdownRenderer({ content }) {
         <div className="bg-black">
             <article className="prose dark:prose-invert max-w-none">
 
-                <ReactMarkdown
+                <ReactMarkdown remarkPlugins={[remarkMath]}
+                               rehypePlugins={[rehypeKatex]}
                     components={{
                         h1: ({ children }) => (
                             <h1 className="text-4xl font-bold text-white mb-6">
@@ -26,9 +28,14 @@ export default function MarkdownRenderer({ content }) {
                                 {children}
                             </h3>
                         ),
+                       h4: ({ children }) => (
+                            <h4 className="text-lg font-semibold text-white mt-6 mb-3">
+                                {children}
+                            </h4>
+                        ),
 
                         p: ({ children }) => (
-                            <p className="text-white/40 leading-7 mb-5">
+                            <p className="text-white/60 leading-7 mb-5">
                                 {children}
                             </p>
                         ),

@@ -61,3 +61,32 @@ int main() {
     return 0;
 }`}
       </CodeEditor>
+
+
+
+
+  {
+    title:"New beginning with java environment ",
+    date: "dec 31, 2026",
+    path: "2026",
+    Author:"scat",
+  },
+  {
+  title: "First time solving some math and physics questions in python using SciPy library",
+    date: "November 25, 2026",
+    path: "astro",
+    Author: "scat",
+  },
+
+  
+
+  https://youtube.com/playlist?list=PLQVvvaa0QuDcjD5BAw2DxE6OF2tius3V3&si=7bn74k7MZA-uB2Ce
+
+
+  https://youtube.com/playlist?list=PLQVvvaa0QuDfhTox0AjmQ6tvTgMBZBEXN&si=pJM0QW_x_xkBVM_b
+
+
+
+  todo list
+  [] add dynamic routing .. with introducing one more element to blog post is category and with like category+path ...generate the url for the post..
+  

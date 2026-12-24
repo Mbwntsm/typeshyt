@@ -7,6 +7,15 @@ import Venv from "../pages/scatposts/Venv"
 import Machinelearning from "../pages/scatposts/Machinelearning";
 import Oops from "../pages/scatposts/Oops"
 import Mermaidmarkdown from "../pages/scatposts/Mermaidmarkdown"
+import PersonalfileRegistry from "../pages/scatposts/PersonalfileRegistry"
+import Pandas from "../pages/scatposts/machinelearning/Pandas"
+import Numpy from "../pages/scatposts/machinelearning/Numpy"
+import Scikitlearn from "../pages/scatposts/machinelearning/Scikitlearn"
+import Matplot from "../pages/scatposts/machinelearning/Matplot"
+import Seaborn from "../pages/scatposts/machinelearning/Seaborn"
+import Traintest from "../pages/scatposts/machinelearning/Traintest"
+import Transformers from "../pages/scatposts/deeplearning/Transformers"
+
 
 
 function ScatRoutes() {
@@ -18,8 +27,21 @@ function ScatRoutes() {
       <Route path="/scat/venv" element={<Venv/>}/>
       <Route path="/scat/machinelearning" element={<Machinelearning/>}/>
       <Route path="/scat/Oops" element={< Oops/>}/>
+
+      {/* */}
       <Route path ="/scat/mermaidandmarkdown" element={<Mermaidmarkdown/>}/>
-     
+      <Route path ="/scat/personalfileregistry" element={<PersonalfileRegistry/>}/>
+      
+      {/* machinelearning routes */}
+      <Route path ="/scat/machinelearning/pandas" element={<Pandas/>}/>
+      <Route path ="/scat/machinelearning/numpy" element={<Numpy/>} />
+      <Route path ="/scat/machinelearning/scikitlearn" element={<Scikitlearn/>} />
+      <Route path ="/scat/machinelearning/matplotlib" element={<Matplot/>} />
+      <Route path ="/scat/machinelearning/seaborn" element={<Seaborn/>} />
+      <Route path ="/scat/machinelearning/traintest" element={<Traintest/>} />    
+      
+      {/* deeplearning routes*/}
+      <Route path ="/scat/transformers" element={<Transformers/>} />
     </Routes>
   );
 }

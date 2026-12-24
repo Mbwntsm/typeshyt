@@ -6,6 +6,11 @@ function Metro() {
 
   const albums: Listz[] = [
     {
+      title: "ACROSS THE SPIDER-VERSE",
+
+      linklink: "https://youtube.com/playlist?list=OLAK5uy_mDtAUPAVaUTz70mL2k-ogoEd7tu9xJJC8&si=4jJuRKDp8w3eWWi3"
+    },
+    {
       title: "Heroes & Villains",
       linklink: "https://youtube.com/playlist?list=OLAK5uy_mCJG6Ov7L7J9LlTA7dYegwcv-Y2p9bq1I&si=1WEKMLToL1w85Xe9"
     },
@@ -19,20 +24,24 @@ function Metro() {
   
       linklink: "https://youtube.com/playlist?list=OLAK5uy_kOqLxfasIlaW_Pv0deo7TNLlGCEzGlbWk&si=Q0N35eRZ4MnIiXHt"
     },
-    {
-      title: "ACROSS THE SPIDER-VERSE",
 
-      linklink: "https://youtube.com/playlist?list=OLAK5uy_mDtAUPAVaUTz70mL2k-ogoEd7tu9xJJC8&si=4jJuRKDp8w3eWWi3"
-    },
-
+        {
+      title: "iluv this",
+  
+      linklink: "https://youtube.com/playlist?list=RDeW7UTxO0IQI&playnext=1&si=Kr-Ee0Hp3WkmeTSS"
+    }
+    
   ];
 
   return (
     <div className="min-h-screen  text-white px-6 py-16">
       <div className="max-w-2xl mx-auto">
         <h1 className="text-3xl font-bold tracking-tight mb-2">
-       If Young Metro Don't Trust You, I'm Gon' Shoot You
+       If Young Metro Don't Trust You, he's Gon' Shoot You!
         </h1>
+         <p className="text-sm text-gray-500 mb-10">
+          Waow, good old days!
+        </p>
       
 
         <div className="flex flex-col gap-3">

@@ -1,16 +1,9 @@
+import { Link } from 'react-router-dom';
 import Paragraph from '../../src/components/Paragarph';
 import Title from '../../src/components/Title';
 import Line from '../../src/components/Line';
-import {Imagie, ImagieBanner, ImagieCenter} from '../../src/components/Imagie';
+import {Imagie} from '../../src/components/Imagie';
 import Cat from '../zimages/meme/cat.jpeg';
-import speedagree from '../zimages/gifs/speedagrees.gif'
-import laugh_tongue_patrick from "../zimages/gifs/laugh-tongue-patrick.gif"
-import lebron from "../zimages/gifs/lebron-tuff.gif"
-import season2_ep10 from "../zimages/gifs/season-2-episode-10.gif"
-import cat_think from "../zimages/gifs/cat-think.gif"
-import angry_speed from "../zimages/gifs/angry-speed.gif"
-import coal_mine from "../zimages/gifs/coal-mine-mining.gif"
-import brick from "../zimages/gifs/octopus-brick.gif"
 
 function Machinelearning(){  
   return(
@@ -37,7 +30,7 @@ And an algorithm that has already learned patterns from data is called a model.<
   <li><strong>Model training:</strong> The algorithm learns patterns from training data.</li>
   <li><strong>Model evaluation:</strong> Measures performance on unseen data.</li>
   <li><strong>Prediction/deployment:</strong> Use the trained model on new observations.</li>
-  <Imagie src={brick} alt='coal_mine'></Imagie>
+  
 </ol>
 
 
@@ -63,7 +56,7 @@ And an algorithm that has already learned patterns from data is called a model.<
 
 
 This post only gonna cover the pure classical machine learning topics and models. No deep learning frameworks like pytorch or tensorflow and no MLOps/cloud platforms.. will definately gonna conver them all later
-<Imagie src={laugh_tongue_patrick} alt="patrick" />
+
 <ol>
   <li><strong>Data collection:</strong> <span>pandas, NumPy</span> — Collect examples from the real world.</li>
   <li><strong>Data preprocessing:</strong> <span>pandas, NumPy, scikit-learn</span> — Clean missing values, duplicates, inconsistent data, etc.</li>
@@ -77,36 +70,58 @@ This post only gonna cover the pure classical machine learning topics and models
 <Line/>
 
 <ol> 
-<Imagie src={lebron} alt='dog-sigma'/>
-  <li>Pandas 1.<a className='text-blue-500' href='https://www.youtube.com/watch?v=VXtjG_GzO7Q'>BroCode </a> 2.<a className='text-blue-500' href='https://youtu.be/2uvysYbKdjM'>Keith galli</a></li>
-  <li>NumPy 1.<a className='text-blue-500' href='https://www.youtube.com/watch?v=VXU4LSAQDSc'>BroCode</a> 2.<a className='text-blue-500' href='https://youtu.be/GB9ByFAIAH4'>Keith galli</a></li>
-  <li>SciPy</li>
-  <li>Seaborn 1.<a className='text-blue-500' href='https://youtu.be/rLVCSmtoA7U'>NeuralNine</a> 2.<a className='text-blue-500' href='https://youtu.be/3Xc3CA655Y4'>mr p solver</a></li>
-  <li>Matplotlib 1.<a className='text-blue-500' href='https://youtu.be/c9vhHUGdav0'>BroCode</a> 2.<a className='text-blue-500' href='https://youtu.be/3Xc3CA655Y4'>Keith galli</a></li>
-  <li>scikit-learn </li>
+
+  <li>
+  <Link to="/scat/machinelearning/pandas" className="text-blue-500">
+      Pandas notes
+      </Link>
+  </li>
+  <li>
+  <Link to="/scat/machinelearning/numpy" className="text-blue-500">
+        Numpy notes
+      </Link>
+  </li>
+   <li>
+    <Link to="/scat/machinelearning/matplotlib" className="text-blue-500">
+      Matplotlib notes
+      </Link></li>
+  <li>
+    <Link to="/scat/machinelearning/seaborn" className="text-blue-500">
+      Seaborn notes
+      </Link>
+  </li>
+  <li>  
+    <Link to="/scat/machinelearning/scikitlearn" className="text-blue-500">
+      Scikit learn notes
+      </Link>
+  </li>
   </ol>
 
 
  <Line />
-<h1>Overview</h1>
+
 <ol>
-  <li>What excatly are labels</li>
-  <li>Independent and dependent variables</li>
-  <li>Samples, features and datasets</li>
-  <li>Different types of features</li>
-  <li>Single feature vs multiple feature datasets</li>
-  <li>Train test split</li>
-  <Imagie src={cat_think} alt='cat-think'/>
-  <a className='text-blue-500' href="https://colab.research.google.com/drive/1vWTPdb7WX8q6CBQxdpoWonv0Zohl2FXm?usp=sharing">Features_labels_samples_types_of_feature_singlefeature_muliplefeature.ipynb</a>
-  <li>and</li>
+  <li>What excatly are labels?</li>
+  <li>Independent and dependent variables?</li>
+  <li>Samples, features and datasets?</li>
+  <li>Different types of features?</li>
+  <li>Single feature vs multiple feature datasets?</li>
+  <li>Train test split?</li>
+  <a className='text-blue-500' href="https://colab.research.google.com/drive/1vWTPdb7WX8q6CBQxdpoWonv0Zohl2FXm?usp=sharing">Features_labels_samples.ipynb</a>
+  <p></p>
   <a className='text-blue-500' href="https://colab.research.google.com/drive/1-Nx-7CQqNzzHcDu81HMVvI47JX0Sbzhr?usp=sharing">Train_test.ipynb</a>
+
+  <p></p>
+  <Link to="/scat/machinelearning/traintest" className="text-blue-500">
+      Train test notes
+      </Link>
+  
 
 
 </ol>
 <Line></Line>
 <h1>Now before jumping into the types of machine learning and models we should first understand the data preprocessing and feature engineering </h1>
 <ol>
-  <Imagie src={season2_ep10} alt='gif'/>
   Preprocessing involves
   <li>1.missing value handling</li>
   <li>2.duplicate data handling</li>
@@ -131,10 +146,11 @@ okay but wait.. this is the last thing to understand before jumping to types of 
   <li>Overfitting and underfitting</li>
   <li>Generalization</li>
   <li>Data leakage</li>
-  <Imagie src={angry_speed} alt='angry-speed'/>
+  
 </ol>
 <Line />
 <h1 className='text-white'> Supervised learning</h1>
+<a className='text-blue-500' href="https://colab.research.google.com/drive/15hYXuwFbcQa7nIVhZ3ctFdBQw1uhJkj5?usp=sharing">supervised_vs_unspervised.ipynb</a>
 <ol>regression
   <li>simple linear regression</li>
   <li>multiple linear regression</li>

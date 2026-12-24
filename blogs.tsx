@@ -6,24 +6,24 @@ type Blogs = {
 };
 
 export const blogs: Blogs[] = [
-  
+
 
   {
-  title: "~ hmmmm electronics hmmmm ~",
-    date: "November 25, 2026",
-    path: "git_pr",
-    Author: "scat",
+    title:"2026 ",
+    date: "dec 31, 2026",
+    path: "2026",
+    Author:"scat",
   },
   {
-  title: "data analysis ",
-    date: "November 25, 2026",
-    path: "git_pr",
-    Author: "scat",
-  },
-  {
-  title: "First time solving some math and physics questions in python using SciPy library",
+  title: "Magit in emacs",
     date: "November 25, 2026",
     path: "astro",
+    Author: "scat",
+  },
+  {
+  title: "Express and mongodb added to this website",
+    date: "November 25, 2026",
+    path: "mern",
     Author: "scat",
   },
   {  
@@ -35,7 +35,7 @@ export const blogs: Blogs[] = [
   {  
     title: "Transformers and NLP",
     date: "November 25, 2026",
-    path: "git_pr",
+    path: "transformers",
     Author: "scat",
   },
   {
@@ -54,6 +54,12 @@ export const blogs: Blogs[] = [
    title: "Object oriented programming and python build system",
     date: "November 25, 2026",
     path: "oops",
+    Author: "scat",
+  },
+  {
+   title: "Personal File Registry using markdown.md and python",
+    date: "November 25, 2026",
+    path: "personalfileregistry",
     Author: "scat",
   },
   {

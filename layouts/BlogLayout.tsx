@@ -24,7 +24,7 @@ function BlogLayout() {
       <div
         className={`mx-auto w-full max-w-6xl h-full overflow-hidden px-5 sm:px-8 flex flex-col ${getProfileColor()}`}
       >
-          <ScrollToTop />
+          { /*<ScrollToTop /> */}
 
         {/* Header */}
         <header className="w-full px-4 sm:px-6 py-5 shrink-0">
@@ -33,13 +33,13 @@ function BlogLayout() {
             {/* Logo */}
             <Link
               to="/"
-              className="text-xl sm:text-2xl font-bold tracking-tight text-white/50 whitespace-nowrap"
+              className="text-xl sm:text-2xl font-bold tracking-tight text-white/100 whitespace-nowrap"
             >
               &lt; TYPESHYT &gt;
             </Link>
 
             {/* Navigation */}
-            <nav className="flex flex-wrap justify-center items-center gap-x-5 gap-y-3 text-xs sm:text-sm font-medium text-white/50 ">
+            <nav className="flex flex-wrap justify-center items-center gap-x-5 gap-y-3 text-xs sm:text-sm font-medium text-white/70 ">
 
       <Link to="/" className="transition hover:text-blue-400">
         HOME

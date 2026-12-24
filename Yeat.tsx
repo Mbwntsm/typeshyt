@@ -73,7 +73,7 @@ export default function Yeat() {
 
 
       {/* HERO */}
-      <section id="home" className="relative flex min-h-[750px] flex-col justify-center px-7 py-24 md:px-20">
+      <section id="home" className="relative flex min-h-[750px] flex-col justify-center px-7 py-10 md:px-20">
         <div className="absolute right-[8%] top-20 animate-[spin_35s_linear_infinite] text-[300px] font-black text-lime-400/[0.035] md:text-[450px]">
           Ë
         </div>

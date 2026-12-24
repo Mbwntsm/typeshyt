@@ -5,6 +5,8 @@ import Vaibhav from "../featured/Vaibhav"
 import Tanmay from "../featured/Tanmay"
 import Arjun from "../featured/Arjun"
 import Metro from "../featured/Metro";
+import Nolyssey from "../featured/Nolyssey"
+import Moviee from "../featured/Moviee"
 
 function FeaturedRoutes() {
   return (
@@ -14,6 +16,8 @@ function FeaturedRoutes() {
       <Route path="/featured/tanmay" element ={<Tanmay/>}/>
       <Route path="/featured/arjun" element ={<Arjun/>}/>
       <Route path="/featured/metro" element={< Metro/>}/>
+      <Route path="/featured/nolyssey" element={< Nolyssey/>}/>
+      <Route path="/featured/soundtracks" element={< Moviee/>}/>
       </Routes>
   );
 }

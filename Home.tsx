@@ -14,7 +14,7 @@ return (
         {blogs.map((blog, index) => (
           <li
             key={index}
-            className="relative group w-full py-1"
+            className="relative group w-full py-1 "
           >
             {/* Centered title */}
             <div className="flex justify-center">

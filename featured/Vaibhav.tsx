@@ -32,10 +32,10 @@ function Vaibhav() {
     <div className="min-h-screen  text-white px-6 py-16">
       <div className="max-w-2xl mx-auto">
         <h1 className="text-3xl font-bold tracking-tight mb-2">
-          Recently
+          All Time In His Head
         </h1>
         <p className="text-sm text-gray-500 mb-10">
-          A collection of albums on repeat.
+          
         </p>
 
         <div className="flex flex-col gap-3">
