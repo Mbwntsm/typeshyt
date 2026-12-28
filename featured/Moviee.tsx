@@ -56,6 +56,11 @@ function Moviee() {
       artist: " ",
       linklink: "https://youtu.be/pcCVNaRMuLc"
     },
+    {
+      title: "Death Note",
+      artist: " ",
+      linklink: "https://youtu.be/ufFxEDjDnEc"
+    },
 
   ];
 

@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600;700&display=swap');
-
+@import "katex/dist/katex.min.css";
 @import "tailwindcss";
 
 @theme {
@@ -38,4 +38,25 @@ body {
   @keyframes marquee {
     to { transform: translateX(-50%); }
   }
+}
+
+/* KaTeX equation colors */
+.katex {
+    color: #93c5fd;
+}
+
+/* Display equations: $$ ... $$ */
+.katex-display {
+    color: #93c5fd;
+    background: rgba(59, 130, 246, 0.06);
+    border: 1px solid rgba(59, 130, 246, 0.12);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 24px 0;
+    overflow-x: auto;
+}
+
+/* Keep equations responsive */
+.katex-display > .katex {
+    white-space: normal;
 }

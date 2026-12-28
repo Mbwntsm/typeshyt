@@ -56,13 +56,7 @@ function Mermaidmarkdown() {
 
 
       <MarkdownRenderer content={myfirst} />
-      <Paragraph>
-        <Link
-          to="/scat/mermaidandmarkdown/md_raw_text_file"
-          className="text-xl sm:text-1xl font-bold tracking-tight text-blue-500 whitespace-nowrap"
-        >
-          Raw_.md_file_of_this_post
-        </Link></Paragraph>
+     
 
     </>
   )

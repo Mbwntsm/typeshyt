@@ -10,7 +10,7 @@ function BlogLayout() {
         return "bg-black";
       case "/rishabh":
         return "bg-black";
-      case "/sulabh":
+      case "/feature":
         return "bg-black";
       default:
         return "bg-black";
@@ -45,13 +45,41 @@ function BlogLayout() {
         HOME
       </Link>
 
-      <Link to="/shows" className="transition hover:text-blue-400">
+      <Link to="/scat/notes" className="transition hover:text-blue-400">
+        LARP
+      </Link>
+
+      <Link to="/scat/forks" className="transition hover:text-blue-400">
+        FORKS
+      </Link>
+
+
+      
+      
+
+
+      <Link to="/show" className="transition hover:text-blue-400">
         SHOWS
       </Link>
        
-      <Link to="/featured" className="transition hover:text-blue-400">
+
+      <Link to="/feature" className="transition hover:text-blue-400">
         FEATURED
       </Link>
+
+      {/* 
+      <Link to="/featured" className="transition hover:text-blue-400">
+        FEATURED
+      </Link> */}
+           
+      
+      {/*<Link to="/shows" className="transition hover:text-blue-400">
+        FUTURE
+      </Link> */}
+
+      <Link to="/todaysxkcd" className="transition hover:text-blue-400">
+         XKCD
+      </Link> 
 
 
       <Link to="/yeat" className="transition hover:text-blue-400">

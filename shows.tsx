@@ -6,33 +6,6 @@ type Shows = {
 };
 
 export const shows: Shows[] = [
-   {
-    title: "Daredevil",
-    date: "November 24, 2026",
-    path: "supernaturals",
-    Author: "shows",
-  },  
-  {
-    title: "True Detective",
-    date: "November 24, 2026",
-    path: "supernaturals",
-    Author: "shows",
-  },  
-
-   {
-    title: "Dexter",
-    date: "November 24, 2026",
-    path: "supernaturals",
-    Author: "shows",
-  },  
-
-   {
-    title: "Charmed",
-    date: "November 24, 2026",
-    path: "supernaturals",
-    Author: "shows",
-  },  
-
     {
     title: "Supernatural",
     date: "November 24, 2026",

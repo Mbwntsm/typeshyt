@@ -1,5 +1,3 @@
-markdown
-
 # Let's Build the Smallest Possible Neural Network
 
 Forget complicated networks for a moment.

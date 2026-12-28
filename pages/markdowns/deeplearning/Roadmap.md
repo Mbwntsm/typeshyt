@@ -36,9 +36,6 @@
 - Gradient descent
 - Mini-batch training
 
-<Link to="/scat/deeplearning/backpropagation" className="text-blue-500">
-      Pandas notes
-</Link>
 
 ## 2. Activation Functions
 
@@ -74,9 +71,16 @@
 - Overfitting and regularization
 - Vanishing and exploding gradients
 
+[Neural Network](/scat/deeplearning/neuralnetworks)
+
+[backpropagation with simple code](/scat/deeplearning/bb_code)
+
+[Neural network from scratch]
+
 ## 6. Libraries to Learn
 
 ### PyTorch — Priority 1
+[pyTorch explained](/scat/deeplearning/pytorch)
 
 Your primary deep learning framework.
 
@@ -139,6 +143,8 @@ Resource: https://wandb.ai/
 - Data augmentation
 - Transfer learning
 - Fine-tuning
+
+[CNN](/scat/deeplearning/cnn)
 
 ## 2. CNN Architectures to Study
 
