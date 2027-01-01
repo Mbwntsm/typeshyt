@@ -1,11 +1,8 @@
 import Paragraph from '../../src/components/Paragarph';
 import Title from '../../src/components/Title';
-import { ImagieBanner } from '../../src/components/Imagie';
-
 import myfirst from '../markdowns/myfirst.md?raw'
 import MarkdownRenderer from '../../src/components/MarkdownRenderer';
 
-import { Link } from 'react-router-dom';
 
 function Mermaidmarkdown() {
 

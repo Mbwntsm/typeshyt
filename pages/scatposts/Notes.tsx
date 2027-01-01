@@ -14,7 +14,13 @@ const testMarkdown = `
 
 [Oops](/scat/oops)
 
+[Kubernetes](/scat/notes/kubernetes)
+
+[Docker](/scat/notes/docker)
+
 [Markdown and Mermaid](/scat/mermaidandmarkdown)
+
+[Magit in emacs](https://docs.magit.vc/magit/magit.pdf)
 
 [Python Virtual Environment venv](/scat/venv)
 `;

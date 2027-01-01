@@ -1,5 +1,4 @@
-import {  Imagie, ImagieCenter } from '../../src/components/Imagie';
-import Paragraph from '../../src/components/Paragarph'
+import { ImagieCenter } from '../../src/components/Imagie';
 import Title from '../../src/components/Title';
 import xaviour1 from "../showposts/posters/xaviour1.png"
 

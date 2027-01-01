@@ -1,5 +1,5 @@
 import MarkdownRenderer from "../../../src/components/MarkdownRenderer";
-import testMarkdown from "./Pytorch.md?raw"
+import testMarkdown from "./pytorch.md?raw"
 
 export default function Pytorch() {
   return (

@@ -14,9 +14,6 @@
 7: LLMs and Generative AI
 8: Other Deep Learning Architectures
 ```
-
-**Goal:** Become capable of building, training, fine-tuning, evaluating, and deploying deep learning and AI applications.
-
 ---
 
 # Phase 1: Deep Learning Fundamentals

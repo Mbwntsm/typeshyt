@@ -1,6 +1,6 @@
 
 import { Link, Outlet, useLocation } from "react-router-dom";
-import ScrollToTop from "../src/scrolltop/ScrollToTop";
+//import ScrollToTop from "../src/scrolltop/ScrollToTop";
 function BlogLayout() {
   const location = useLocation();
 

@@ -1,8 +1,8 @@
-import {  Imagie, ImagieCenter } from '../../src/components/Imagie';
+import {  ImagieCenter } from '../../src/components/Imagie';
 import Paragraph from '../../src/components/Paragarph'
 import Title from '../../src/components/Title';
 import goldenboy from "../showposts/posters/goldenboy1995.jpg"
-import { useEffect, useState } from 'react';
+
 
 
 function Goldenboy(){

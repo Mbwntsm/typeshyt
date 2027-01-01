@@ -28,6 +28,8 @@ import Mathss from "../pages/scatposts/Mathss"
 import Notes from "../pages/scatposts/Notes";
 import CommunicationProtocols from "../pages/markdowns/networking/Communicationprotocols";
 import Forks from "../pages/scatposts/Forks"
+import DockerLesson from "../pages/notes/DockerLesson";
+import KubernetesLesson from "../pages/notes/KubernetesLesson";
 
 function ScatRoutes() {
   return (
@@ -62,9 +64,9 @@ function ScatRoutes() {
 
       {/* notes */}
       <Route path = "/scat/notes" element = {<Notes/>}/>
-      
       <Route path ="/scat/notes/derivative" element={<Derivative/>}/>
-
+      <Route path ="/scat/notes/docker" element={<DockerLesson/>}/>
+      <Route path ="/scat/notes/kubernetes" element={<KubernetesLesson/>}/>
 
       {/* shows */}
       <Route path="/show" element={<Showss/>}/>

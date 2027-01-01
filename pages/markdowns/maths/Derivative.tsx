@@ -1,5 +1,3 @@
-
-import React from "react";
 import MarkdownRenderer from "../../../src/components/MarkdownRenderer";
 
 const testMarkdown = String.raw`
