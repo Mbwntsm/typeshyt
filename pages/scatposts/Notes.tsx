@@ -6,8 +6,6 @@ const testMarkdown = `
 
 [NN, CNN, RNN, LSTM, TRANSFORMERS & NLP](/scat/transformers)
 
-[Derivative](/scat/notes/derivative)
-
 [Machine Learning](/scat/machinelearning)
 
 [Communtication Protocols](/notes/networking/communicationprotocols)

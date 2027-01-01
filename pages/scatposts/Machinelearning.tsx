@@ -15,7 +15,7 @@ function Machinelearning(){
    
     <Paragraph> 
       
-      <p className='text-white'> &lt;shoutout to Amaan for funding this post and Arjun for actually reviewing and fixing my code!&gt;</p>
+      <p className='text-white'> &lt;shoutout to Amaan for funding this post and Rishabh for actually reviewing and fixing my code!&gt;</p>
       <p>what is machine learning right?</p>
       Machine learning is nothing but an algorithm that learns patterns from data and uses those learned patterns to predict your shit.
 And an algorithm that has already learned patterns from data is called a model.<br/>formal definition of machine learning
